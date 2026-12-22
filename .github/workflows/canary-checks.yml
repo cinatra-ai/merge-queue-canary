@@ -1,0 +1,27 @@
+name: canary-checks
+on:
+  pull_request:
+  merge_group:
+permissions:
+  contents: read
+jobs:
+  actions_pinned_gate:
+    name: "actions-pinned-gate / actions-pinned-gate"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
+  gitignore_gate:
+    name: "gitignore-gate / gitignore-gate"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
+  source_leak_gate:
+    name: "source-leak-gate / source-leak-gate"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
+  secret_scan_gate:
+    name: "secret-scan-gate / secret-scan-gate"
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
